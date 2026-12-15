@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS ve CSS Seçicileri - Konu Anlatımı</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #faf3e7;
+            color: #3d3a34;
+            margin: 20px;
+            line-height: 1.6;
+        }
+
+        #ana-baslik {
+            color: #5b21b6;
+            margin-bottom: 5px;
+        }
+
+        #alt-bilgi-baslik {
+            margin-top: 0;
+            margin-bottom: 20px;
+            color: #6b6560;
+        }
+
+        #nav-alani {
+            background-color: #ffffff;
+            padding: 10px 15px;
+            border: 1px solid #e8e0d2;
+            margin-bottom: 20px;
+        }
+
+
+        .kutu {
+            background-color: #ffffff;
+            border: 1px solid #e3ddd0;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+
+        .vurgulu-yazi {
+            color: #dc2626;
+            font-weight: bold;
+        }
+
+        .bilgi-kutusu {
+            background-color: #ede9fe;
+            padding: 12px 15px;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+
+
+        a {
+            color: #7c3aed;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div id="nav-alani">
+        <a href="projeler.html">Geri Dön</a> |
+        <a href="index.html">Ana Sayfa</a>
+    </div>
+
+
+    <h1 id="ana-baslik">CSS ve CSS Seçicileri (Konu Anlatımı)</h1>
+    <p id="alt-bilgi-baslik">
+        <b>Ders:</b> Web Tasarımı Temelleri | <b>Hazırlayan:</b> Mustafa Taha
+    </p>
+
+
+    <div class="kutu">
+        <h2>1. CSS Nedir ve Neden Kullanılır?</h2>
+        <p>
+            <b>CSS (Cascading Style Sheets)</b>, HTML ile oluşturulan iskelet yapının renklerini, yazı tiplerini,
+            boyutlarını, arka planlarını ve konumlandırmasını düzenlemek için kullanılan biçimlendirme dilidir.
+        </p>
+        <div class="bilgi-kutusu">
+            <b>CSS Ekleme Yöntemleri:</b>
+            <ol>
+                <li><b>Satır İçi (Inline) CSS:</b> Doğrudan HTML etiketine <code>style="..."</code> yazılarak uygulanır.
+                </li>
+                <li><b>Dahili (Internal) CSS:</b> head bölümünde style etiketleri arasına yazılır (bu sayfada kullanılan yöntem).</li>
+                <li><b>Harici (External) CSS:</b> Ayrı bir .css dosyası oluşturulup link etiketi ile sayfaya bağlanır.</li>
+            </ol>
+        </div>
+    </div>
+
+
+    <div class="kutu">
+        <h2>2. Temel CSS Seçicileri</h2>
+        <p>CSS'te HTML öğelerini seçip stil vermek için en çok kullanılan 3 temel seçici vardır:</p>
+
+        <ul>
+            <li>
+                <b>1. Element (Etiket) Seçici:</b> Doğrudan etiket adı yazılır (örn: <code>p</code>, <code>h1</code>). 
+                Sayfadaki o etikete sahip tüm elemanları etkiler.
+            </li>
+            <li style="margin-top: 10px;">
+                <b>2. Sınıf (Class) Seçici:</b> Önüne nokta <code>.</code> konularak yazılır (örn: <code>.kutu</code>). 
+                Aynı sınıfa sahip birden çok öğeye ortak stil vermek için kullanılır.
+            </li>
+            <li style="margin-top: 10px;">
+                <b>3. ID Seçici:</b> Önüne diyez <code>#</code> işareti konularak yazılır (örn: <code>#ana-baslik</code>). 
+                Sayfada sadece tek ve benzersiz bir öğeye stil vermek için kullanılır.
+            </li>
+        </ul>
+    </div>
+
+
+    <div class="kutu">
+        <h2>3. Seçicilerin Canlı Örnekleri</h2>
+
+        <h3>A) Element Seçici Örneği:</h3>
+        <p>Bu paragraf doğrudan <code>body</code> ve <code>p</code> element seçicilerinden yazı tipi ve renk stilini
+            almaktadır.</p>
+
+        <h3>B) Class (Sınıf) Seçici Örneği:</h3>
+        <p class="vurgulu-yazi">
+            Bu metin <code>class="vurgulu-yazi"</code> sınıfına sahiptir. CSS tarafında kırmızı ve kalın yapılmıştır.
+        </p>
+    </div>
+
+
+    <div class="kutu">
+        <h2>4. CSS Kutu Modeli (Box Model)</h2>
+        <p>Her HTML elemanı etrafında görünmez bir kutu barındırır. Bu kutu 4 parçadan oluşur:</p>
+        <ul>
+            <li><b>Content (İçerik):</b> Metin veya resmin bulunduğu alan.</li>
+            <li><b>Padding (İç Boşluk):</b> İçerik ile kenarlık arasındaki boşluk.</li>
+            <li><b>Border (Kenarlık):</b> Kutu çevresindeki sınır çizgisi.</li>
+            <li><b>Margin (Dış Boşluk):</b> Kutunun diğer öğelerle arasındaki dış mesafe.</li>
+        </ul>
+    </div>
+
+
+    <div style="text-align: center; margin-top: 30px; color: #777777;">
+        <hr>
+        <small>Mustafa Taha - Web Tasarımı Temelleri Dersi</small>
+    </div>
+
+</body>
+
+</html>

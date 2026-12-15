@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeler ve Ödevler - Mustafa Taha</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4, h5, .navbar-brand, .display-3, .display-4 { font-family: 'Sora', sans-serif; }
+    </style>
+</head>
+
+<body class="d-flex flex-column min-vh-100 text-white" style="background: linear-gradient(180deg, #0c1222 0%, #131b2e 50%, #0c1222 100%); background-attachment: fixed;">
+
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm sticky-top" style="background: rgba(12,18,34,.9); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(148,163,184,.12);">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html" style="letter-spacing:.5px;">
+                <i class="bi bi-terminal-fill me-2" style="color:#34d399;"></i>mustafa.taha
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Menüyü Aç">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-1">
+                    <li class="nav-item">
+                        <a class="nav-link rounded-pill px-3 py-2" href="index.html" style="color:#94a3b8;">Ana Sayfa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link rounded-pill px-3 py-2 active" aria-current="page" href="projeler.html" style="background:rgba(52,211,153,.18); color:#6ee7b7;">Projeler / Ödevler</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-5 position-relative overflow-hidden" style="background: radial-gradient(circle at 15% 20%, rgba(52,211,153,.12), transparent 50%), radial-gradient(circle at 85% 80%, rgba(56,189,248,.1), transparent 50%);">
+        <div class="blob" style="width:380px;height:380px;background:#34d399;top:-120px;right:10%;"></div>
+        <div class="blob" style="width:320px;height:320px;background:#818cf8;bottom:-120px;left:5%;animation-delay:-6s;"></div>
+        <div class="container position-relative">
+            <div class="row align-items-end g-3">
+                <div class="col-lg-8">
+                    <span class="badge rounded-pill px-3 py-2 mb-3 d-inline-block" style="background:rgba(52,211,153,.15);color:#6ee7b7;">Portfolyo</span>
+                    <h1 class="display-4 fw-bold mb-2" style="font-weight:800;">Ders Projeleri <span style="color:#34d399;">ve Ödevler</span></h1>
+                    <p class="lead mb-0" style="color:#94a3b8;">Öğrenilen konulara göre hazırlanan uygulama çalışmaları</p>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <span class="badge rounded-pill px-3 py-2" style="background:rgba(148,163,184,.12);color:#94a3b8;"><i class="bi bi-grid-3x3-gap me-1"></i> 9 Proje</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="container py-5 flex-grow-1">
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4">
+                <a href="html-etiketleri.html" class="text-decoration-none d-block h-100">
+                    <div class="card h-100 border-0 shadow-sm project-card" style="background: rgba(30,41,59,.8); border: 1px solid rgba(148,163,184,.15) !important;">
+                        <div class="project-preview" style="--accent:#f87171;">
+                            <div class="preview-bar">
+                                <span class="preview-dot" style="background:#f87171"></span>
+                                <span class="preview-dot" style="background:#fbbf24"></span>
+                                <span class="preview-dot" style="background:#34d399"></span>
+                                <span class="ms-2" style="font-size:.68rem;color:#64748b;">site-onizleme.local</span>
+                            </div>
+                            <div class="preview-body">
+                                <div class="preview-hero"><i class="bi bi-filetype-html" style="font-size:2.2rem;"></i></div>
+                                <div class="preview-line"></div>
+                                <div class="preview-line short"></div>
+                            </div>
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <span class="rounded-3 d-inline-flex align-items-center justify-content-center" style="width:48px;height:48px;background:rgba(239,68,68,.15);"><i class="bi bi-filetype-html fs-4" style="color:#f87171;"></i></span>
+                                <span class="badge rounded-pill" style="background:rgba(148,163,184,.15);color:#94a3b8;">Saf HTML</span>
+                            </div>
+                            <h5 class="card-title fw-bold text-white mb-2">HTML Etiketleri</h5>
+                            <p class="card-text mb-3" style="color:#94a3b8;">
+                                Hiçbir CSS stili içermeyen, tamamen saf HTML etiketleriyle hazırlanmış kapsamlı konu anlatımı ve örnekler.
+                            </p>
+                            <span class="mt-auto text-primary fw-semibold"><i class="bi bi-arrow-right-circle me-1"></i>İncele</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <a href="css-secicileri.html" class="text-decoration-none d-block h-100">
+                    <div class="card h-100 border-0 shadow-sm project-card" style="background: rgba(30,41,59,.8); border: 1px solid rgba(148,163,184,.15) !important;">
+                        <div class="project-preview" style="--accent:#22d3ee;">
+                            <div class="preview-bar">
+                                <span class="preview-dot" style="background:#f87171"></span>
+                                <span class="preview-dot" style="background:#fbbf24"></span>
+                                <span class="preview-dot" style="background:#34d399"></span>
+                                <span class="ms-2" style="font-size:.68rem;color:#64748b;">site-onizleme.local</span>
+                            </div>
+                            <div class="preview-body">
+                                <div class="preview-hero"><i class="bi bi-filetype-css" style="font-size:2.2rem;"></i></div>
+                                <div class="preview-line"></div>
+                                <div class="preview-line short"></div>
+                            </div>
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <span class="rounded-3 d-inline-flex align-items-center justify-content-center" style="width:48px;height:48px;background:rgba(6,182,212,.15);"><i class="bi bi-filetype-css fs-4" style="color:#22d3ee;"></i></span>
+                                <span class="badge rounded-pill" style="background:rgba(148,163,184,.15);color:#94a3b8;">CSS3</span>
+                            </div>
+                            <h5 class="card-title fw-bold text-white mb-2">CSS ve CSS Seçicileri</h5>
+                            <p class="card-text mb-3" style="color:#94a3b8;">
+                                Element, Class ve ID seçicileri, CSS ekleme yolları ve kutu modelini (Box Model) anlatan temel CSS uygulaması.
+                            </p>
+                            <span class="mt-auto text-primary fw-semibold"><i class="bi bi-arrow-right-circle me-1"></i>İncele</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <a href="kedi-sitesi/index.html" class="text-decoration-none d-block h-100">
+                    <div class="card h-100 border-0 shadow-sm project-card" style="background: rgba(30,41,59,.8); border: 1px solid rgba(148,163,184,.15) !important;">
+                        <div class="project-preview" style="--accent:#fbbf24;">
+                            <div class="preview-bar">
+                                <span class="preview-dot" style="background:#f87171"></span>
+                                <span class="preview-dot" style="background:#fbbf24"></span>
+                                <span class="preview-dot" style="background:#34d399"></span>
+                                <span class="ms-2" style="font-size:.68rem;color:#64748b;">site-onizleme.local</span>
+                            </div>
+                            <div class="preview-body">
+                                <div class="preview-hero"><i class="bi bi-cat" style="font-size:2.2rem;"></i></div>
+                                <div class="preview-line"></div>
+                                <div class="preview-line short"></div>
+                            </div>
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <span class="rounded-3 d-inline-flex align-items-center justify-content-center" style="width:48px;height:48px;background:rgba(245,158,11,.15);"><i class="bi bi-cat fs-4" style="color:#fbbf24;"></i></span>
+                                <span class="badge rounded-pill" style="background:rgba(148,163,184,.15);color:#94a3b8;">Çok Sayfalı</span>
+                            </div>
+                            <h5 class="card-title fw-bold text-white mb-2">Kedi Sitesi</h5>
+                            <p class="card-text mb-3" style="color:#94a3b8;">
+                                Kediler ve İnsanlar konulu; resim galerisi, türler, bilimsel araştırmalar ve hakkında sayfalarından oluşan çok sayfalı web tasarımı.
+                            </p>
+                            <span class="mt-auto text-primary fw-semibold"><i class="bi bi-arrow-right-circle me-1"></i>İncele</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <a href="bootstrap-portfolyo.html" class="text-decoration-none d-block h-100">
+                    <div class="card h-100 border-0 shadow-sm project-card" style="background: rgba(30,41,59,.8); border: 1px solid rgba(148,163,184,.15) !important;">
+                        <div class="project-preview" style="--accent:#a78bfa;">
+                            <div class="preview-bar">
+                                <span class="preview-dot" style="background:#f87171"></span>
+                                <span class="preview-dot" style="background:#fbbf24"></span>
+                                <span class="preview-dot" style="background:#34d399"></span>
+                                <span class="ms-2" style="font-size:.68rem;color:#64748b;">site-onizleme.local</span>
+                            </div>
+                            <div class="preview-body">
+                                <div class="preview-hero"><i class="bi bi-person-badge" style="font-size:2.2rem;"></i></div>
+                                <div class="preview-line"></div>
+                                <div class="preview-line short"></div>
+                            </div>
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <span class="rounded-3 d-inline-flex align-items-center justify-content-center" style="width:48px;height:48px;background:rgba(139,92,246,.15);"><i class="bi bi-person-badge fs-4" style="color:#a78bfa;"></i></span>
+                                <span class="badge rounded-pill" style="background:rgba(148,163,184,.15);color:#94a3b8;">Bootstrap</span>
+                            </div>
+                            <h5 class="card-title fw-bold text-white mb-2">Bootstrap Portfolyo</h5>
+                            <p class="card-text mb-3" style="color:#94a3b8;">
+                                Scrollspy navigasyon, yetenek çubukları, duyarlı proje grid alanı ve modern iletişim formu barındıran tek sayfa portfolyo.
+                            </p>
+                            <span class="mt-auto text-primary fw-semibold"><i class="bi bi-arrow-right-circle me-1"></i>İncele</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <a href="bootstrap-urun-tanitim.html" class="text-decoration-none d-block h-100">
+                    <div class="card h-100 border-0 shadow-sm project-card" style="background: rgba(30,41,59,.8); border: 1px solid rgba(148,163,184,.15) !important;">
+                        <div class="project-preview" style="--accent:#818cf8;">
+                            <div class="preview-bar">
+                                <span class="preview-dot" style="background:#f87171"></span>
+                                <span class="preview-dot" style="background:#fbbf24"></span>
+                                <span class="preview-dot" style="background:#34d399"></span>
+                                <span class="ms-2" style="font-size:.68rem;color:#64748b;">site-onizleme.local</span>
+                            </div>
+                            <div class="preview-body">
+                                <div class="preview-hero"><i class="bi bi-pc-display" style="font-size:2.2rem;"></i></div>
+                                <div class="preview-line"></div>
+                                <div class="preview-line short"></div>
+                            </div>
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <span class="rounded-3 d-inline-flex align-items-center justify-content-center" style="width:48px;height:48px;background:rgba(99,102,241,.15);"><i class="bi bi-pc-display fs-4" style="color:#818cf8;"></i></span>
+                                <span class="badge rounded-pill" style="background:rgba(148,163,184,.15);color:#94a3b8;">Bootstrap</span>
+                            </div>
+                            <h5 class="card-title fw-bold text-white mb-2">Bootstrap Ürün Tanıtımı</h5>
+                            <p class="card-text mb-3" style="color:#94a3b8;">
+                                Carousel slayt gösterisi, fiyatlandırma tabloları, ürün karşılaştırması, accordion SSS ve modal sipariş formu içeren ürün sayfası.
+                            </p>
+                            <span class="mt-auto text-primary fw-semibold"><i class="bi bi-arrow-right-circle me-1"></i>İncele</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <a href="bootstrap-karslezzet.html" class="text-decoration-none d-block h-100">
+                    <div class="card h-100 border-0 shadow-sm project-card" style="background: rgba(30,41,59,.8); border: 1px solid rgba(148,163,184,.15) !important;">
+                        <div class="project-preview" style="--accent:#4ade80;">
+                            <div class="preview-bar">
+                                <span class="preview-dot" style="background:#f87171"></span>
+                                <span class="preview-dot" style="background:#fbbf24"></span>
+                                <span class="preview-dot" style="background:#34d399"></span>
+                                <span class="ms-2" style="font-size:.68rem;color:#64748b;">site-onizleme.local</span>
+                            </div>
+                            <div class="preview-body">
+                                <div class="preview-hero"><i class="bi bi-shop" style="font-size:2.2rem;"></i></div>
+                                <div class="preview-line"></div>
+                                <div class="preview-line short"></div>
+                            </div>
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <span class="rounded-3 d-inline-flex align-items-center justify-content-center" style="width:48px;height:48px;background:rgba(34,197,94,.15);"><i class="bi bi-shop fs-4" style="color:#4ade80;"></i></span>
+                                <span class="badge rounded-pill" style="background:rgba(148,163,184,.15);color:#94a3b8;">Bootstrap</span>
+                            </div>
+                            <h5 class="card-title fw-bold text-white mb-2">Bootstrap Web Sitesi</h5>
+                            <p class="card-text mb-3" style="color:#94a3b8;">
+                                Kars Yöresel Lezzetleri restoran tanıtımı, yöresel lezzet menü kartları, rezervasyon formu ve müşteri yorumları.
+                            </p>
+                            <span class="mt-auto text-primary fw-semibold"><i class="bi bi-arrow-right-circle me-1"></i>İncele</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <a href="isparta-gulleri.html" class="text-decoration-none d-block h-100">
+                    <div class="card h-100 border-0 shadow-sm project-card" style="background: rgba(30,41,59,.8); border: 1px solid rgba(148,163,184,.15) !important;">
+                        <div class="project-preview" style="--accent:#f472b6;">
+                            <div class="preview-bar">
+                                <span class="preview-dot" style="background:#f87171"></span>
+                                <span class="preview-dot" style="background:#fbbf24"></span>
+                                <span class="preview-dot" style="background:#34d399"></span>
+                                <span class="ms-2" style="font-size:.68rem;color:#64748b;">site-onizleme.local</span>
+                            </div>
+                            <div class="preview-body">
+                                <div class="preview-hero"><i class="bi bi-flower1" style="font-size:2.2rem;"></i></div>
+                                <div class="preview-line"></div>
+                                <div class="preview-line short"></div>
+                            </div>
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <span class="rounded-3 d-inline-flex align-items-center justify-content-center" style="width:48px;height:48px;background:rgba(236,72,153,.15);"><i class="bi bi-flower1 fs-4" style="color:#f472b6;"></i></span>
+                                <span class="badge rounded-pill" style="background:rgba(148,163,184,.15);color:#94a3b8;">Bootstrap</span>
+                            </div>
+                            <h5 class="card-title fw-bold text-white mb-2">Isparta Gülleri</h5>
+                            <p class="card-text mb-3" style="color:#94a3b8;">
+                                Gül üretimiyle ünlü Isparta'yı, gül bahçelerini ve gül suyundan gül yağına kadar yapılan ürünleri Bootstrap ile anlatan ödev.
+                            </p>
+                            <span class="mt-auto text-primary fw-semibold"><i class="bi bi-arrow-right-circle me-1"></i>İncele</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <a href="responsive-tasarim-bootstrapsiz.html" class="text-decoration-none d-block h-100">
+                    <div class="card h-100 border-0 shadow-sm project-card" style="background: rgba(30,41,59,.8); border: 1px solid rgba(148,163,184,.15) !important;">
+                        <div class="project-preview" style="--accent:#38bdf8;">
+                            <div class="preview-bar">
+                                <span class="preview-dot" style="background:#f87171"></span>
+                                <span class="preview-dot" style="background:#fbbf24"></span>
+                                <span class="preview-dot" style="background:#34d399"></span>
+                                <span class="ms-2" style="font-size:.68rem;color:#64748b;">site-onizleme.local</span>
+                            </div>
+                            <div class="preview-body">
+                                <div class="preview-hero"><i class="bi bi-phone" style="font-size:2.2rem;"></i></div>
+                                <div class="preview-line"></div>
+                                <div class="preview-line short"></div>
+                            </div>
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <span class="rounded-3 d-inline-flex align-items-center justify-content-center" style="width:48px;height:48px;background:rgba(14,165,233,.15);"><i class="bi bi-phone fs-4" style="color:#38bdf8;"></i></span>
+                                <span class="badge rounded-pill" style="background:rgba(148,163,184,.15);color:#94a3b8;">Responsive</span>
+                            </div>
+                            <h5 class="card-title fw-bold text-white mb-2">Responsive Tasarım Bootstrap'sız</h5>
+                            <p class="card-text mb-3" style="color:#94a3b8;">
+                                Farklı ekran boyutlarına uyum sağlayan, mobil ve masaüstü cihazlarda düzgün görünen duyarlı web tasarım uygulaması.
+                            </p>
+                            <span class="mt-auto text-primary fw-semibold"><i class="bi bi-arrow-right-circle me-1"></i>İncele</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <a href="Bootstrap-responsive-tasarim.html" class="text-decoration-none d-block h-100">
+                    <div class="card h-100 border-0 shadow-sm project-card" style="background: rgba(30,41,59,.8); border: 1px solid rgba(148,163,184,.15) !important;">
+                        <div class="project-preview" style="--accent:#a78bfa;">
+                            <div class="preview-bar">
+                                <span class="preview-dot" style="background:#f87171"></span>
+                                <span class="preview-dot" style="background:#fbbf24"></span>
+                                <span class="preview-dot" style="background:#34d399"></span>
+                                <span class="ms-2" style="font-size:.68rem;color:#64748b;">site-onizleme.local</span>
+                            </div>
+                            <div class="preview-body">
+                                <div class="preview-hero"><i class="bi bi-bootstrap" style="font-size:2.2rem;"></i></div>
+                                <div class="preview-line"></div>
+                                <div class="preview-line short"></div>
+                            </div>
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <span class="rounded-3 d-inline-flex align-items-center justify-content-center" style="width:48px;height:48px;background:rgba(139,92,246,.15);"><i class="bi bi-bootstrap fs-4" style="color:#a78bfa;"></i></span>
+                                <span class="badge rounded-pill" style="background:rgba(148,163,184,.15);color:#94a3b8;">Responsive</span>
+                            </div>
+                            <h5 class="card-title fw-bold text-white mb-2">Bootstrap'li Responsive Tasarım</h5>
+                            <p class="card-text mb-3" style="color:#94a3b8;">
+                                Bootstrap bileşenleri ve ızgara sistemi kullanılarak farklı ekran boyutlarına uyum sağlayan duyarlı web tasarım uygulaması.
+                            </p>
+                            <span class="mt-auto text-primary fw-semibold"><i class="bi bi-arrow-right-circle me-1"></i>İncele</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="py-4 mt-auto" style="background: rgba(8,12,24,.95); border-top: 1px solid rgba(148,163,184,.12);">
+        <div class="container text-center">
+            <p class="mb-1 fw-semibold" style="font-family:'Sora';">Web Tasarımı Temelleri Dersi</p>
+            <small style="color:#475569;">Mustafa Taha &copy; 2026</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

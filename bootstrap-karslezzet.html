@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kars Yöresel Lezzetleri - Doğu Anadolu Mutfağı</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        section {
+            scroll-margin-top: 70px;
+        }
+        .hero-banner {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('https://commons.wikimedia.org/wiki/Special:FilePath/Adana_kebab_with_bulgur.jpg?width=1600') center/cover no-repeat;
+            min-height: 85vh;
+        }
+        .lezzet-img {
+            height: 220px;
+            object-fit: cover;
+        }
+        .nav-back-btn {
+            background-color: #ffc107;
+            color: #000 !important;
+            font-weight: 600;
+            border-radius: 6px;
+            padding: 6px 14px !important;
+            margin-right: 15px;
+        }
+        .nav-back-btn:hover {
+            background-color: #e0a800;
+        }
+        .card-menu {
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .card-menu:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.12) !important;
+        }
+    </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#karsNav">
+
+    <nav id="karsNav" class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-warning fs-3" href="bootstrap-karslezzet.html#anasayfa">
+                Kars Yöresel Lezzetleri
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Menüyü Aç">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link nav-back-btn" href="projeler.html"><i class="bi bi-arrow-left"></i> Ödevlere Dön</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link active" href="bootstrap-karslezzet.html#anasayfa">Ana Sayfa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bootstrap-karslezzet.html#menuler">Lezzetlerimiz</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bootstrap-karslezzet.html#hakkimizda">Hakkımızda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bootstrap-karslezzet.html#yorumlar">Müşteri Yorumları</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bootstrap-karslezzet.html#rezervasyon">Rezervasyon & Sipariş</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="anasayfa" class="hero-banner d-flex align-items-center text-white text-center">
+        <div class="container py-5">
+            <span class="badge bg-warning text-dark px-3 py-2 rounded-pill fs-6 mb-3 fw-bold">Doğu Anadolu'nun Eşsiz Mutfağı</span>
+            <h1 class="display-3 fw-bold mb-3">Kars'ın Kadim Lezzetleri</h1>
+            <p class="lead mb-4 mx-auto" style="max-width: 750px;">
+                Dünyaca ünlü Kars mantısından kaymaklı baklavasına, taş fırında pişen pideye kadar Doğu Anadolu'nun en otantik tatları sofranızda.
+            </p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="bootstrap-karslezzet.html#menuler" class="btn btn-warning btn-lg px-4 fw-bold shadow">
+                    <i class="bi bi-book-half me-2"></i>Menüyü Gör
+                </a>
+                <a href="bootstrap-karslezzet.html#rezervasyon" class="btn btn-outline-light btn-lg px-4">
+                    <i class="bi bi-calendar-check me-2"></i>Masa Ayırt
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-5 bg-white border-bottom">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <div class="col-md-4">
+                    <div class="p-3">
+                        <i class="bi bi-fire fs-1 text-danger mb-3 d-block"></i>
+                        <h4 class="fw-bold">Taş Fırın & Odun Ateşi</h4>
+                        <p class="text-secondary">Pide ve böreklerimiz geleneksel taş fırında, hakiki odun ateşinde pişirilir.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-3">
+                        <i class="bi bi-patch-check-fill fs-1 text-success mb-3 d-block"></i>
+                        <h4 class="fw-bold">Kars'ın Süt Ürünleri</h4>
+                        <p class="text-secondary">Kars kaşarı ve gravyeri ile yayla tereyağı, yöremizin en taze süt ürünleriyle hazırlanır.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-3">
+                        <i class="bi bi-truck fs-1 text-warning mb-3 d-block"></i>
+                        <h4 class="fw-bold">Sıcacık Hızlı Paket Servis</h4>
+                        <p class="text-secondary">Özel ısı korumalı çantalarımızla çıtırlığını kaybetmeden kapınıza kadar ulaştırıyoruz.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menuler" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="text-warning fw-bold text-uppercase">Özenle Hazırlanan</span>
+                <h2 class="display-5 fw-bold">Kars Lezzetlerimiz</h2>
+                <p class="text-secondary">Usta ellerinden sofranıza gelen otantik Doğu Anadolu tatları</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-menu h-100 border-0 shadow-sm overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?q=80&w=600&auto=format&fit=crop" class="card-img-top lezzet-img" alt="Kars Mantısı">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title fw-bold mb-0">Kars Mantısı</h5>
+                                <span class="badge bg-danger fs-6">320 ₺</span>
+                            </div>
+                            <p class="card-text text-secondary">
+                                Dünyaca ünlü devasa Kars mantısı; bol sarımsaklı yoğurt, tereyağı ve pul biber sosuyla. (40 adet)
+                            </p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <a href="bootstrap-karslezzet.html#rezervasyon" class="btn btn-outline-warning text-dark w-100 fw-semibold">Sipariş Ver</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-menu h-100 border-0 shadow-sm overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=600&auto=format&fit=crop" class="card-img-top lezzet-img" alt="Kars Kavurması">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title fw-bold mb-0">Kars Kavurması</h5>
+                                <span class="badge bg-danger fs-6">390 ₺</span>
+                            </div>
+                            <p class="card-text text-secondary">
+                                Kendi yağına ağır ağır kavrulan kuzu eti, közlenmiş biber ve domatesle geleneksel usulde.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <a href="bootstrap-karslezzet.html#rezervasyon" class="btn btn-outline-warning text-dark w-100 fw-semibold">Sipariş Ver</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-menu h-100 border-0 shadow-sm overflow-hidden">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX5stH8NhmWfVlJLsySFd5IjNm9O3kjowytADktS46a2kzcI9-3albr2ha&s=10" class="card-img-top lezzet-img" alt="Piti">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title fw-bold mb-0">Piti</h5>
+                                <span class="badge bg-danger fs-6">360 ₺</span>
+                            </div>
+                            <p class="card-text text-secondary">
+                                Kars'a özgü, kuzu eti ve bulgurla hazırlanan geleneksel tencere yemeği; sarımsaklı yoğurt sosuyla servis edilir.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <a href="bootstrap-karslezzet.html#rezervasyon" class="btn btn-outline-warning text-dark w-100 fw-semibold">Sipariş Ver</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-menu h-100 border-0 shadow-sm overflow-hidden">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdq2kpDMVJPR7CqnCzNx0pqUBkDjCJAcNwrBBjJl4XlA&s=10" class="card-img-top lezzet-img" alt="Kars Kaşarı">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title fw-bold mb-0">Kars Kaşarı Tabağı</h5>
+                                <span class="badge bg-danger fs-6">220 ₺</span>
+                            </div>
+                            <p class="card-text text-secondary">
+                                Kars'ın meşhur kaşar peyniri, gravyer ve kaymağı; domates, salatalık ve zeytinle hazırlanan yöresel kahvaltı tabağı.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <a href="bootstrap-karslezzet.html#rezervasyon" class="btn btn-outline-warning text-dark w-100 fw-semibold">Sipariş Ver</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-menu h-100 border-0 shadow-sm overflow-hidden">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmzsUpJZbXmjtOScTCdJ_xF0GLqy4Ca0iGplkFaNZq5wZli_ZERAqlLySS&s=10" class="card-img-top lezzet-img" alt="Kars Kazı">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title fw-bold mb-0">Kars Kazı (Kuzu İncik)</h5>
+                                <span class="badge bg-danger fs-6">450 ₺</span>
+                            </div>
+                            <p class="card-text text-secondary">
+                                Kuzu incik, kendi yağı ve kemik suyunda saatlerce ağır ağır pişirilir; yanında pilav ve yoğurtla servis edilir.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <a href="bootstrap-karslezzet.html#rezervasyon" class="btn btn-outline-warning text-dark w-100 fw-semibold">Sipariş Ver</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-menu h-100 border-0 shadow-sm overflow-hidden">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp_OuIZlf3yqAQP9xj-ooMDF_d3czHKuMcMTVNYmS6nKOrcZnZoqR5m5Y&s=10" class="card-img-top lezzet-img" alt="Hengel">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title fw-bold mb-0">Hengel (Kars Mantısı)</h5>
+                                <span class="badge bg-danger fs-6">300 ₺</span>
+                            </div>
+                            <p class="card-text text-secondary">
+                                Kars'a özgü büyük boy mantı çeşidi; bol sarımsaklı yoğurt ve kızgın tereyağı sosuyla geleneksel usulde.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <a href="bootstrap-karslezzet.html#rezervasyon" class="btn btn-outline-warning text-dark w-100 fw-semibold">Sipariş Ver</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="hakkimizda" class="py-5 bg-white">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=800&auto=format&fit=crop" class="img-fluid rounded-4 shadow" alt="Restoranımız">
+                </div>
+                <div class="col-lg-6">
+                    <span class="badge bg-danger px-3 py-2 rounded-pill mb-2">Ustalık & Tecrübe</span>
+                    <h2 class="display-6 fw-bold mb-3">Kars Mutfağının Hikayesi</h2>
+                    <p class="text-secondary leading-relaxed mb-4">
+                        2001 yılından bu yana Kars'ın kadim mutfak kültürünü ve Doğu Anadolu'nun zengin lezzet mirasını sofralarınıza taşıyoruz. 
+                        Mantımızın sırrı; incecik açılmış hamurunda, sarımsaklı yoğurdunda ve Kars kaymağının o eşsiz lezzetinde gizlidir.
+                    </p>
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-award-fill text-warning fs-2 me-3"></i>
+                                <div>
+                                    <h6 class="fw-bold mb-0">25+ Yıllık Tecrübe</h6>
+                                    <small class="text-muted">Doğu Anadolu lezzeti</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-heart-fill text-danger fs-2 me-3"></i>
+                                <div>
+                                    <h6 class="fw-bold mb-0">%100 Memnuniyet</h6>
+                                    <small class="text-muted">Güler yüzlü hizmet</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="yorumlar" class="py-5 bg-light">
+        <div class="container text-center">
+            <h2 class="display-6 fw-bold mb-5">Misafirlerimizin Yorumları</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div id="yorumCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner bg-white p-5 rounded-4 shadow-sm">
+                            <div class="carousel-item active">
+                                <div class="text-warning mb-3">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                                <p class="fs-5 fst-italic text-secondary">
+                                    "Kars mantısını ilk kez burada yedim, porsiyon gerçekten devasa! Yoğurt sosu ve tereyağı mükemmel. Kars kaşarlı pideyi de mutlaka deneyin."
+                                </p>
+                                <h6 class="fw-bold text-dark mt-3 mb-0">Ahmet Yılmaz</h6>
+                                <small class="text-muted">Gurme Gezgin</small>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="text-warning mb-3">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                                <p class="fs-5 fst-italic text-secondary">
+                                    "Ailecek kış akşamı geldik, haşlama ve kaymaklı baklava harikaydı. Personel çok ilgili, mekan sıcak."
+                                </p>
+                                <h6 class="fw-bold text-dark mt-3 mb-0">Selin Kaya</h6>
+                                <small class="text-muted">Müşteri</small>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#yorumCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon bg-dark rounded-circle" aria-hidden="true"></span>
+                            <span class="visually-hidden">Önceki</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#yorumCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon bg-dark rounded-circle" aria-hidden="true"></span>
+                            <span class="visually-hidden">Sonraki</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rezervasyon" class="py-5 bg-white">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-lg rounded-4 p-4 p-md-5">
+                        <div class="text-center mb-4">
+                            <h2 class="fw-bold">Masa Ayırtın veya Sipariş Verin</h2>
+                            <p class="text-secondary">Özel günleriniz ve toplu siparişleriniz için bize form üzerinden kolayca ulaşabilirsiniz.</p>
+                        </div>
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold">Adınız Soyadınız</label>
+                                    <input type="text" class="form-control" placeholder="Adınız" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold">Telefon Numaranız</label>
+                                    <input type="tel" class="form-control" placeholder="05XX XXX XX XX" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold">Kişi Sayısı</label>
+                                    <select class="form-select">
+                                        <option>1 - 2 Kişi</option>
+                                        <option selected>3 - 5 Kişi</option>
+                                        <option>6 - 10 Kişi</option>
+                                        <option>10+ Kişi (Grup)</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold">Tarih & Saat</label>
+                                    <input type="datetime-local" class="form-control" required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label fw-semibold">Özel İstek / Sipariş Notu</label>
+                                    <textarea class="form-control" rows="3" placeholder="Acılı/acısız tercihi veya masa konumu notunuz..."></textarea>
+                                </div>
+                                <div class="col-12 text-center mt-4">
+                                    <button type="submit" class="btn btn-warning btn-lg px-5 fw-bold shadow">
+                                        <i class="bi bi-send-check me-2"></i>Talebi Gönder
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white-50 py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h4 class="text-warning fw-bold mb-3"><i class="bi bi-fire"></i> Kars Yöresel Lezzetleri</h4>
+                    <p>Doğu Anadolu'nun otantik lezzetlerini geleneksel taş fırında pişirip misafirlerimize sunuyoruz.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="text-white fw-bold mb-3">Çalışma Saatleri</h5>
+                    <p class="mb-1">Pazartesi - Pazar: 11:00 - 23:00</p>
+                    <p>Paket Servis: 11:30 - 22:30</p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="text-white fw-bold mb-3">İletişim & Konum</h5>
+                    <p class="mb-1"><i class="bi bi-geo-alt-fill text-warning me-2"></i> Cumhuriyet Cad. No:15, Merkez / Kars</p>
+                    <p class="mb-1"><i class="bi bi-telephone-fill text-warning me-2"></i> (0474) 222 00 XX</p>
+                    <p><i class="bi bi-envelope-fill text-warning me-2"></i> siparis@karslezzetleri.com</p>
+                </div>
+            </div>
+            <hr class="border-secondary my-4">
+            <div class="text-center">
+                <small>Mustafa Taha - Web Tasarımı Temelleri Dersi</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
